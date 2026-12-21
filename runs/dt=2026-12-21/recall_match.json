@@ -1,0 +1,19 @@
+{
+ "step": "recall_match",
+ "run_at": "2026-12-21T15:57:16+00:00",
+ "recalls": 18207,
+ "matched": 14819,
+ "match_rate": 0.8139,
+ "product_level_rate": 0.2408,
+ "by_method": {
+  "openfda_block": 3243,
+  "ndc_keyword": 354,
+  "ndc_bare": 7,
+  "firm_text": 780,
+  "generic_name": 10435
+ },
+ "window_start": "20241209",
+ "window_recalls": 1679,
+ "window_match_rate": 0.941,
+ "window_product_level_rate": 0.6081
+}
